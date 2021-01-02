@@ -71,3 +71,18 @@ as the news headline.
 
 You must implement the necessary threads so that the client application can wait for the
 results without blocking the graphical interface.
+
+# Worker
+The worker should be able to be launched in a normal Java process, for example by executing:
+
+# java Worker server_server
+
+Where server_address is the IP address of the machine where the server is running. When the
+worker is launched must connect to the server and send the indication that it is a worker. After making the
+startup should repeat the following steps:
+1. 1. wait for a new task,
+1. 2. perform the task,
+1. 3. return the result of its execution to the server.
+
+If the connection to the server fails the worker should try to reestablish this connection by ignoring the job
+that you may have done in the meantime.
