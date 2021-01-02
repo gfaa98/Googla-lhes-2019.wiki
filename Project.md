@@ -75,7 +75,7 @@ results without blocking the graphical interface.
 # Worker
 The worker should be able to be launched in a normal Java process, for example by executing:
 
-# java Worker server_server
+`java Worker server_server`
 
 Where server_address is the IP address of the machine where the server is running. When the
 worker is launched must connect to the server and send the indication that it is a worker. After making the
